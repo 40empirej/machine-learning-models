@@ -4,19 +4,32 @@
   "timestamp": "2024-10-27T10:30:00Z",
   "version": "1.2.3",
   "dependencies": {
-    "database": "online",
-    "model_registry": "online",
-    "message_queue": "healthy"
+    "database": {
+      "status": "online",
+      "version": "9.5"
+    },
+    "model_registry": {
+      "status": "online",
+      "version": "2.1"
+    },
+    "message_queue": {
+      "status": "healthy",
+      "version": "3.8"
+    }
   },
   "metrics": {
     "cpu_usage": 0.15,
     "memory_usage": 0.60,
     "request_latency": 0.02,
-    "active_models": 5
+    "active_models": 5,
+    "requests_per_second": 120
   },
   "alerts": [],
   "build_info": {
     "git_sha": "a1b2c3d4e5f6",
-    "build_date": "2024-10-26T18:00:00Z"
-  }
+    "build_date": "2024-10-26T18:00:00Z",
+    "build_number": "1234"
+  },
+  "health_check_interval": "60s",
+  "description": "Heartbeat for machine learning model service."
 }
